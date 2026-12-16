@@ -1,4 +1,7 @@
 # Spotify Live Trending Songs Analytics
+## 📊 Live Interactive Dashboard
+
+[🚀 View Spotify Dashboard](https://sanjanachauhan2005.github.io/Spotify-Live-Trending-Analytics/Spotify_Dashboard.html)
 
 ## Project Overview
 This project analyzes Spotify India Daily Top 200 songs using Python, SQL, MySQL, and Power BI.
